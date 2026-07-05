@@ -1,10 +1,9 @@
 # HashTag-Trend-Analysis-System-Using-Big-Data-Technologies
 A Big Data-driven hashtag trend analysis system that collects and processes social media data in real time, identifies trending hashtags using frequency and time-based windows, and visualizes trends dynamically for actionable insights.
 
-**Course:** ICS1612 — Big Data Management Lab  
+**Course:** ICS1612 - Big Data Management Lab  
 **Batch:** 2023–2028 | 5 Year Integrated MTech (CSE) | AY: 2025–26 (EVEN)  
 **Team:** Moogambigai A · Nandhika Saravanan  
-**Reg. No.:** 31222370027 · 3122237001028
 
 ---
 
